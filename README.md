@@ -55,7 +55,7 @@ pip install pandas numpy matplotlib seaborn plotly openpyxl
 jupyter notebook Аналіз_Продажів.ipynb
 ```
 
-Або відкрити ноутбук у [Google Colab](https://colab.research.google.com) через File → Upload notebook.
+Або відкрити ноутбук у https://colab.research.google.com/drive/1CvqMrxDS2yIIZgovvLoTZnZbpAiIIulv
 
 ## 💻 Код
 
