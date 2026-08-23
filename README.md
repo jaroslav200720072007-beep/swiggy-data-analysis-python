@@ -48,14 +48,9 @@
 ### 7. Графіки
 Візуалізація: розподіл цін, дохід по штатах, залежність ціни від кількості оцінок, топ-10 міст за доходом, частка доходу по категоріях, розподіл рейтингів.
 
-## ▶️ Як запустити
+## ▶️ Як Переглянути Код, Аналітику, та Графіки
 
-```bash
-pip install pandas numpy matplotlib seaborn plotly openpyxl
-jupyter notebook Аналіз_Продажів.ipynb
-```
-
-Або відкрити ноутбук у https://colab.research.google.com/drive/1CvqMrxDS2yIIZgovvLoTZnZbpAiIIulv
+Відкрийте код за посиланням щоб самостійно запустити його https://colab.research.google.com/drive/1CvqMrxDS2yIIZgovvLoTZnZbpAiIIulv?usp=sharing
 
 ## 💻 Код
 
